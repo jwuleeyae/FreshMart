@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshMart | Budget Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">FreshMart</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="promos.html">Weekly Promos</a>
+        <a href="calculator.html" class="active">Budget Calculator</a>
+        <a href="branches.html">Branches</a>
+        <a href="healthy.html">Healthy Living</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-banner">
+        <h1>Shopping Budget Calculator</h1>
+        <p>Plan your grocery expenses before visiting!</p>
+    </section>
+
+    <section class="section">
+        <div class="calculator">
+            <h2>Your Shopping List</h2>
+
+            <input type="text" id="item" placeholder="Grocery item">
+            <input type="number" id="price" placeholder="Price">
+            <input type="number" id="quantity" placeholder="Quantity" min="1" value="1">
+
+            <button onclick="addItem()">Add Item</button>
+
+            <ul id="shopping-list"></ul>
+
+            <h3>Total: ₱<span id="total">0.00</span></h3>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 FreshMart Grocery Store. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
